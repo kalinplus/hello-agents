@@ -47,6 +47,7 @@ def get_attraction(city: str, weather: str) -> str:
     
     # 3. 构造一个精确的查询
     query = f"'{city}' 在'{weather}'天气下最值得去的旅游景点推荐及理由"
+    print(f"[DEBUG] get attraction query: {query}")
     
     try:
         # 4. 调用API，include_answer=True会返回一个综合性的回答

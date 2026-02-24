@@ -15,7 +15,7 @@ AGENT_SYSTEM_PROMPT = """
 你的每次回复必须遵循以下输出格式，包含一对 Thought 和 Action：
 
 Thought: [你的思考过程和下一步计划]
-Action：[你将要采取的行动]
+Action: [你将要采取的行动]
 
 Action 的格式必须是以下之一：
 1. 调用工具: function_name(arg_name="arg_value", ...)
